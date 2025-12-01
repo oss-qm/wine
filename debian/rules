@@ -1,6 +1,6 @@
 #!/usr/bin/make -f
 
-VERSION := -10.19
+VERSION := -10.20
 
 # add DEB_* variables to the environment
 include /usr/share/dpkg/architecture.mk

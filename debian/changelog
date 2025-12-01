@@ -1,6 +1,6 @@
-wine (10.19~mtx46) unstable; urgency=medium
+wine (10.20~mtx1) unstable; urgency=medium
 
-  * update to 10.19 + mtx patches
+  * update to 10.20 + mtx patches
 
  -- Enrico Weigelt <info@metux.net>  Mon, 17 Nov 2025 19:53:14 +0000
 
